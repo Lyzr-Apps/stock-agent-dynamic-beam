@@ -1,0 +1,47 @@
+{
+  "agent_name": "Stock Analysis Agent",
+  "agent_id": "698bc91f71cc26621aa010e2",
+  "agent_purpose": "Stock analysis and email delivery",
+  "description": "Analyzes portfolio stocks and sends morning briefing email",
+  "response_schema": {
+    "status": "string (success|error)",
+    "result": {
+      "response": "string",
+      "action_taken": "string (optional)",
+      "data": "object (optional, any structured data)",
+      "suggestions": [
+        "string (optional)"
+      ]
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string (ISO)"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "response": "I've completed the task you requested",
+      "action_taken": "Processed the input and generated output",
+      "data": {
+        "key": "value"
+      },
+      "suggestions": [
+        "You might also want to try X"
+      ]
+    },
+    "metadata": {
+      "agent_name": "Stock Analysis Agent",
+      "timestamp": "2025-01-15T10:30:00Z"
+    }
+  },
+  "is_actual_tested": false,
+  "test_timestamp": "2026-02-11T00:12:33.740708",
+  "test_message_used": "Hello, provide a sample response",
+  "raw_test_response": "Your query is too general to provide a specific sample response. The search results contain multiple types of response examples for different contexts. Could you clarify what type of response you're looking for?\n\n**Available response categories include:**\n\n- **Positive review responses** \u2014 for thanking customers who left favorable reviews[1]\n- **Customer complaint responses** \u2014 for addressing customer issues and concerns[3]\n- **Follow-up responses** \u2014 for checking in after previous interactions[3]\n- **Automated email responses** \u2014 for out-of-office or standardized acknowledgments[4]\n- **Live chat canned responses** \u2014 for greeting and welcoming customers[5]\n- **Product exchange responses** \u2014 for handling damaged or incorrect items[3]\n\nPlease specify which type of response you need and provide any relevant context (such as the situation, tone preference, or customer type), and I can provide targeted examples tailored to your needs.",
+  "test_error": "Response not valid JSON: Expecting value: line 1 column 1 (char 0)",
+  "actual_test_response": {
+    "raw_text": "# Stock Analysis Summary\n\nI can provide a comprehensive analysis for **Apple (AAPL)** based on the available search results, but I don't have search data for Google (GOOGL) or Tesla (TSLA) to complete a full analysis of your requested portfolio.\n\n## AAPL - Apple Inc. | **HOLD**\n\n**Current Price:** $278.12 (as of February 6, 2026)[6]\n\n**Financial Performance:**\nApple reported strong first quarter results with 16% year-over-year revenue growth to $143.8 billion and a record-setting 19% EPS growth, demonstrating robust business performance[4]. The company generated nearly $54 billion in operating cash flow and returned almost $32 billion to shareholders[4].\n\n**Analyst Sentiment:**\nWall Street consensus is **Moderate Buy** with an average 12-month price target of $252.47, representing -3.94% downside from current levels[3]. Of 33 analysts, 16 have buy ratings, 11 hold ratings, 2 sell ratings, and 4 strong buy ratings[3]. Price targets range from $170 to $315[3].\n\n**Key Catalysts:**\nPositive momentum from stronger-than-expected app store spending in January (per Goldman Sachs commentary) and strong iPhone demand signal healthy consumer spending[1]. The company projects revenue growth for the March quarter[1].\n\n**Risk Factors:**\n**Supply chain constraints** on memory chips pose a significant concern, with management noting \"very lean channel inventory\" and entering \"supply chase mode\"[2]. Apple's trailing P/E ratio of 34.14x exceeds the sector median of 23.99x, suggesting the stock may need a valuation cooldown[2]. Additionally, European regulatory scrutiny of app store payment rules could impact services revenue[1], and broader tech sector volatility may create continued stock price swings[1].\n\n**Recommendation Rationale:** The **HOLD** rating reflects the mixed picture of strong fundamentals and solid financial results offset by valuation concerns, supply constraints, and near-term downside indicated by analyst consensus. Current risk/reward appears balanced rather than compelling for new positions.\n\n---\n\n**Note:** To provide buy/hold/sell recommendations for Google and Tesla, I would need access to current market data, recent analyst reports, and technical indicators for those stocks. Would you like me to analyze those securities with additional search results?"
+  },
+  "test_passed": false
+}

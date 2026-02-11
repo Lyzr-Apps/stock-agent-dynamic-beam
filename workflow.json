@@ -1,0 +1,35 @@
+{
+  "workflow": {
+    "nodes": [
+      {
+        "id": "input_node",
+        "type": "Input",
+        "label": "Scheduled/Manual Trigger",
+        "nodeCategory": "input"
+      },
+      {
+        "id": "stock_analysis_agent",
+        "type": "Agent",
+        "label": "Stock Analysis Agent",
+        "nodeCategory": "agent",
+        "agent_id": "698bc91f71cc26621aa010e2"
+      },
+      {
+        "id": "output_node",
+        "type": "Output",
+        "label": "Email Report",
+        "nodeCategory": "end"
+      }
+    ],
+    "edges": [
+      {
+        "source": "input_node",
+        "target": "stock_analysis_agent"
+      },
+      {
+        "source": "stock_analysis_agent",
+        "target": "output_node"
+      }
+    ]
+  }
+}
